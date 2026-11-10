@@ -18,6 +18,7 @@ bool ll_push_front(LL *list, double value);
 bool ll_push_back(LL *list, double value);
 bool ll_pop_front(LL *list, double *out_value);
 bool ll_pop_back(LL *list, double *out_value);
+bool ll_remove_at(LL *list, uint32_t index, double *out_value);
 bool ll_find(LL *list, double value, uint32_t *out_index);
 void ll_clear(LL *list);
 
