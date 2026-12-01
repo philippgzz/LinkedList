@@ -14,11 +14,11 @@ int main(void) {
     }
 
     fprintf(datei, "Minute,Temperatur,HeizungAn\n");
-
+    
     double temperatur = 18.0;
     bool heizungAn = false;
 
-    for (int minute = 0; minute < 10; minute++) {
+    for (int minute = 0; minute < 1000; minute++) {
         double hysterese = 0.5;
         double sollwert = 22.0;
         if (temperatur < sollwert - hysterese) {
